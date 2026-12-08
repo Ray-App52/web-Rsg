@@ -1,3 +1,6 @@
 {
-  "rewrites": [{ "source": "/fichajes/:ruta*", "destination": "/fichajes/index.html" }]
+  "rewrites": [
+    { "source": "/fichajes/:ruta*", "destination": "/fichajes/index.html" },
+    { "source": "/obrador/:ruta*", "destination": "/obrador/index.html" }
+  ]
 }

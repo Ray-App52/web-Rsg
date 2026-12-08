@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Mundyapps-obrador · Instalar</title>
+<meta name="description" content="Instala Mundyapps-obrador, la gestión para obradores de panadería y pastelería. 30 días de prueba con todas las funciones. Tus datos se quedan en tu equipo." />
+<meta name="theme-color" content="#2A241D" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<style>
+  :root { --fondo:#F6F2EA; --sup:#fff; --texto:#2A241D; --suave:#6B6255; --borde:#E2DCCC; --acento:#A2661F; --acento-fondo:#F1E4CD; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#1d1a17; --sup:#28241f; --texto:#f1ebe3; --suave:#b3a99d; --borde:#413a32; --acento:#e0a55a; --acento-fondo:#3a2c1c; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  img.logo { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { margin: 12px 0 4px; font-size: 1.8rem; }
+  .lema { color: var(--suave); margin: 0 0 20px; }
+  .acciones { display:flex; flex-wrap:wrap; gap:10px; margin: 20px 0; }
+  a.boton { font: inherit; padding: 12px 20px; border-radius: 10px; border: 1px solid var(--borde); background: var(--sup); color: var(--texto); text-decoration: none; min-height: 48px; display: inline-flex; align-items: center; }
+  .primario { background: var(--acento) !important; color: #fff !important; border-color: var(--acento) !important; font-weight: 600; }
+  ul.lista { padding-left: 20px; } ul.lista li { margin: 6px 0; }
+  .tarjeta { background: var(--sup); border: 1px solid var(--borde); border-radius: 12px; padding: 14px 16px; margin: 14px 0; }
+  .tarjeta h2 { margin: 0 0 6px; font-size: 1.05rem; }
+  .prueba { background: var(--acento-fondo); border-color: var(--acento); }
+  .meta { color: var(--suave); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="apple-touch-icon.png" alt="Icono de Mundyapps-obrador" width="96" height="96" />
+  <h1>Mundyapps-obrador</h1>
+  <p class="lema">Compras, albaranes, recetas con escandallo, ventas, ingresos y personal para obradores de panadería y pastelería. Sin cuentas: tus datos se quedan en tu equipo.</p>
+
+  <p class="tarjeta prueba">Prueba gratuita de 30 días con todas las funciones, también la IA. Al terminar, tus datos siguen siendo tuyos: puedes verlos y exportarlos.</p>
+
+  <div class="acciones">
+    <a class="boton primario" href="https://obrador.mundyapps.com" target="_blank" rel="noopener">⬇️ Abrir e instalar la app</a>
+    <a class="boton" href="./">▶ Probar antes la demo</a>
+    <a class="boton" href="ayuda.html">📖 Guía y vídeos</a>
+  </div>
+
+  <ul class="lista">
+    <li>La app se abre en <strong>obrador.mundyapps.com</strong> y desde ahí se instala.</li>
+    <li>Pensada para el PC del obrador; también funciona en tablet y móvil.</li>
+    <li>Funciona sin conexión una vez instalada (la IA necesita internet). Se actualiza sola.</li>
+    <li>Empieza vacía: los datos de la demo no se pasan a la versión completa.</li>
+  </ul>
+
+  <div class="tarjeta" id="ayuda-pc"><h2>PC o Android (Chrome / Edge)</h2>Abre la app y pulsa el icono de instalar de la barra de direcciones, o el menú ⋮ › «Instalar aplicación». Quedará en tu escritorio o en la pantalla de inicio.</div>
+  <div class="tarjeta" id="ayuda-ios"><h2>iPhone / iPad (Safari)</h2>Abre la app, pulsa el botón Compartir y elige «Añadir a pantalla de inicio».</div>
+
+  <p class="meta">Licencias y consultas: <a href="/?demo=Obrador#contacto">formulario de contacto</a></p>
+  <p class="meta"><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></p>
+</main>
+<script>
+  if (/iphone|ipad|ipod/i.test(navigator.userAgent)) document.getElementById('ayuda-pc').style.display = 'none';
+</script>
+<script src="/volver-web.js" defer></script>
+</body>
+</html>

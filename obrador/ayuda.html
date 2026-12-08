@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Guía de Mundyapps-obrador · Vídeos</title>
+<meta name="description" content="Cómo se usa Mundyapps-obrador, la app de gestión para obradores de panadería y pastelería: compras, albaranes, recetas y escandallos, ventas, personal e IA. Con vídeos cortos." />
+<meta name="theme-color" content="#2A241D" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<style>
+  :root { --fondo:#F6F2EA; --sup:#fff; --texto:#2A241D; --suave:#6B6255; --borde:#E2DCCC; --acento:#A2661F; --acento-fondo:#F1E4CD; --crema:#FBF3E4; --ok:#2f7a3d; --aviso:#9a6200; --aviso-fondo:#fff4d6; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#1d1a17; --sup:#28241f; --texto:#f1ebe3; --suave:#b3a99d; --borde:#413a32; --acento:#e0a55a; --acento-fondo:#3a2c1c; --crema:#3a2c18; --ok:#7cc98a; --aviso:#f0b84a; --aviso-fondo:#33291a; } }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  a { color: var(--acento); }
+  .marco { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 32px; max-width: 1200px; margin: 0 auto; padding: 24px 16px 80px; }
+  nav.indice { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: .95rem; }
+  nav.indice strong { display: block; margin: 0 0 8px; color: var(--acento); }
+  nav.indice ol { margin: 0; padding-left: 28px; }
+  nav.indice li { margin: 4px 0; }
+  nav.indice .ir-videos { margin: 0 0 8px; font-weight: 600; }
+  nav.indice a { color: var(--texto); text-decoration: none; }
+  nav.indice a:hover { color: var(--acento); text-decoration: underline; }
+  header.portada { background: linear-gradient(135deg, var(--acento-fondo), var(--sup) 70%); border: 1px solid var(--borde); border-radius: 20px; padding: 28px; margin-bottom: 28px; }
+  header.portada .marca { display: flex; align-items: center; gap: 14px; }
+  header.portada img { width: 64px; height: 64px; border-radius: 16px; }
+  h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; margin: 0; }
+  .lema { color: var(--suave); margin: 10px 0 0; max-width: 62ch; }
+  .botones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .boton { display: inline-flex; align-items: center; gap: 6px; min-height: 46px; padding: 10px 18px; border-radius: 12px; border: 1px solid var(--borde); background: var(--sup); color: var(--texto); text-decoration: none; font-weight: 600; }
+  .boton.primario { background: var(--acento); border-color: var(--acento); color: #fff; }
+  section { background: var(--sup); border: 1px solid var(--borde); border-radius: 18px; padding: 24px 26px; margin: 0 0 24px; }
+  section > h2 { margin: 0 0 6px; font-size: 1.55rem; display: flex; align-items: center; gap: 12px; }
+  section > h2 .num { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--acento); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+  h3 { margin: 26px 0 6px; font-size: 1.18rem; }
+  .intro { color: var(--suave); margin-top: 0; }
+  figure { margin: 14px 0 22px; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--borde); border-radius: 12px; box-shadow: 0 6px 22px rgba(43, 38, 34, .12); background: #fff; }
+  figure img.pequena { width: auto; max-width: 100%; }
+  figcaption { color: var(--suave); font-size: .92rem; margin-top: 8px; }
+  .video { margin: 14px 0 22px; background: var(--crema); border: 1px solid var(--borde); border-radius: 14px; padding: 12px; }
+  .video video { display: block; width: 100%; height: auto; border-radius: 10px; background: #000; }
+  .video p { margin: 8px 4px 0; font-weight: 600; }
+  .pasos { counter-reset: paso; list-style: none; padding: 0; margin: 10px 0 16px; }
+  .pasos > li { counter-increment: paso; position: relative; padding: 4px 0 8px 44px; }
+  .pasos > li::before { content: counter(paso); position: absolute; left: 0; top: 2px; width: 30px; height: 30px; border-radius: 50%; background: var(--acento-fondo); color: var(--acento); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 12px 0; }
+  .caja { border: 1px solid var(--borde); border-radius: 14px; padding: 14px 16px; background: var(--fondo); }
+  .caja h4 { margin: 0 0 6px; font-size: 1.05rem; }
+  .caja ol, .caja ul { margin: 0; padding-left: 20px; }
+  .nota { border-left: 4px solid var(--acento); background: var(--acento-fondo); padding: 10px 14px; border-radius: 0 10px 10px 0; margin: 14px 0; }
+  .aviso { border-left: 4px solid var(--aviso); background: var(--aviso-fondo); padding: 10px 14px; border-radius: 0 10px 10px 0; margin: 14px 0; }
+  .colores { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 14px; padding: 0; list-style: none; }
+  .colores li { padding: 3px 12px; border-radius: 999px; border: 2px solid; font-weight: 600; font-size: .92rem; }
+  kbd { font: 600 .9em system-ui, sans-serif; border: 1px solid var(--borde); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; background: var(--sup); }
+  .lista-videos { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+  .lista-videos a { display: block; padding: 10px 14px; border-radius: 12px; background: var(--crema); border: 1px solid var(--borde); color: var(--texto); text-decoration: none; font-weight: 600; }
+  .lista-videos a::before { content: '▶ '; color: var(--acento); }
+  details { border: 1px solid var(--borde); border-radius: 12px; padding: 10px 14px; margin: 8px 0; background: var(--fondo); }
+  details summary { cursor: pointer; font-weight: 600; }
+  footer { color: var(--suave); font-size: .9rem; text-align: center; margin-top: 30px; }
+  @media (max-width: 900px) {
+    .marco { grid-template-columns: 1fr; gap: 16px; }
+    nav.indice { position: static; max-height: none; background: var(--sup); border: 1px solid var(--borde); border-radius: 16px; padding: 14px 16px; }
+    section { padding: 18px 16px; }
+  }
+  @media print {
+    body { background: #fff; color: #000; font-size: 11pt; }
+    .marco { display: block; padding: 0; }
+    nav.indice, .botones, .video, .solo-pantalla { display: none !important; }
+    header.portada, section { border: none; box-shadow: none; padding: 0; margin: 0 0 14pt; background: none; }
+    section { break-before: page; }
+    section#instalar { break-before: auto; }
+    figure { break-inside: avoid; }
+    figure img { box-shadow: none; max-height: 125mm; width: auto; max-width: 100%; }
+    .solo-papel { display: block !important; }
+    a { color: #000; }
+  }
+  .solo-papel { display: none; }
+  .video .pendiente { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--sup); border: 1px dashed var(--borde); color: var(--suave); font-weight: 600; text-align: center; padding: 16px; }
+  .completa { display: inline-block; font-size: .8rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: var(--acento); color: #fff; vertical-align: middle; }
+</style>
+</head>
+<body>
+<div class="marco">
+  <nav class="indice" aria-label="Índice">
+    <strong>Índice</strong>
+    <p class="ir-videos"><a href="#videos">▶ Vídeos cortos (5)</a></p>
+    <ol>
+      <li><a href="#probar">Probar la demo o instalar la app</a></li>
+      <li><a href="#primeros-pasos">Primeros pasos</a></li>
+      <li><a href="#compras">Compras: albaranes y facturas</a></li>
+      <li><a href="#recetas">Recetas, escandallos y oferta</a></li>
+      <li><a href="#ventas">Ventas, ingresos y personal</a></li>
+      <li><a href="#ia">Leer documentos con IA</a></li>
+      <li><a href="#copias">Tus datos y las copias</a></li>
+      <li><a href="#preguntas">Preguntas frecuentes</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <header class="portada">
+      <div class="marca">
+        <img src="apple-touch-icon.png" alt="" width="64" height="64" />
+        <div>
+          <h1>Guía de Mundyapps-obrador</h1>
+        </div>
+      </div>
+      <p class="lema">La gestión de un obrador pequeño de panadería y pastelería en una sola app: compras y proveedores, albaranes y facturas, recetas con escandallo, cartas de venta, facturas a clientes, ingresos y personal. Funciona en el navegador del PC del obrador y tus datos se quedan en tu equipo.</p>
+      <div class="botones">
+        <a class="boton primario" href="./">▶ Probar la demo</a>
+        <a class="boton" href="descargar.html">⬇️ Instalar la app (30 días gratis)</a>
+        <a class="boton" href="/demos.html">Volver a las demos</a>
+      </div>
+    </header>
+
+    <section id="videos" class="solo-pantalla">
+      <h2><span class="num">▶</span> Vídeos cortos</h2>
+      <p class="intro">Cada vídeo dura alrededor de un minuto. Están grabados con los datos de ejemplo de «Obrador La Espiga», los mismos de la demo.</p>
+      <ul class="lista-videos">
+        <li><a href="#video-primeros-pasos">1 · Primeros pasos</a></li>
+        <li><a href="#video-compras">2 · Compras: albaranes y facturas</a></li>
+        <li><a href="#video-recetas">3 · Recetas y escandallo</a></li>
+        <li><a href="#video-facturar">4 · Facturar e ingresos</a></li>
+        <li><a href="#video-ia">5 · Leer documentos con IA</a></li>
+      </ul>
+    </section>
+
+    <!-- 1 -->
+    <section id="probar">
+      <h2><span class="num">1</span> Probar la demo o instalar la app</h2>
+      <div class="rejilla">
+        <div class="caja">
+          <h4>La demo</h4>
+          <ul>
+            <li>Se abre en el navegador, sin registrarte.</li>
+            <li>Trae los datos ficticios de «Obrador La Espiga».</li>
+            <li>Puedes crear, editar y borrar: los cambios se quedan solo en tu navegador.</li>
+            <li>«Restablecer», en la franja de arriba, vuelve a los datos de ejemplo.</li>
+          </ul>
+        </div>
+        <div class="caja">
+          <h4>La versión completa</h4>
+          <ul>
+            <li>Se instala como app en el PC (y en tablet o móvil).</li>
+            <li>Empieza vacía, con tus propios datos.</li>
+            <li>30 días de prueba con todas las funciones, también la IA.</li>
+            <li>Funciona sin conexión una vez instalada.</li>
+          </ul>
+        </div>
+      </div>
+      <p><a class="boton primario" href="descargar.html">⬇️ Cómo instalar la versión completa</a></p>
+    </section>
+
+    <!-- 2 -->
+    <section id="primeros-pasos">
+      <h2><span class="num">2</span> Primeros pasos</h2>
+      <p class="intro">La pantalla de bienvenida lleva al panel de módulos. Desde el menú de la izquierda vas a cada sección, y el botón 🏠 de abajo a la derecha te devuelve al inicio.</p>
+      <div class="video" id="video-primeros-pasos">
+        <video controls preload="none" poster="ayuda/video/1-primeros-pasos.jpg" src="ayuda/video/1-primeros-pasos.mp4" playsinline></video>
+        <p>Vídeo 1 · Primeros pasos: bienvenida, panel de módulos y configuración de empresa</p>
+      </div>
+      <ol class="pasos">
+        <li>En <strong>Configuración de empresa</strong> pon el nombre, el NIF, la dirección y el logo: salen en tus facturas.</li>
+        <li>Da de alta tus <strong>proveedores</strong> en Acreedores.</li>
+        <li>Empieza a registrar albaranes: los artículos se crean solos a partir de sus líneas.</li>
+      </ol>
+      <div class="nota">Cada sección recuerda lo que estás editando aunque cambies de sección, pero no guarda sola: pulsa «Guardar» antes de cerrar el navegador.</div>
+    </section>
+
+    <!-- 3 -->
+    <section id="compras">
+      <h2><span class="num">3</span> Compras: albaranes y facturas</h2>
+      <p class="intro">Registra la mercancía al recibirla y compárala con la factura del proveedor a final de mes.</p>
+      <div class="video" id="video-compras">
+        <video controls preload="none" poster="ayuda/video/2-compras.jpg" src="ayuda/video/2-compras.mp4" playsinline></video>
+        <p>Vídeo 2 · Albaranes, artículos y facturas recibidas</p>
+      </div>
+      <div class="rejilla">
+        <div class="caja"><h4>Albaranes</h4><p>Proveedor, número, fecha y líneas con cantidad, precio, descuento e IVA. Al revisarlo, el albarán queda contabilizado.</p></div>
+        <div class="caja"><h4>Artículos</h4><p>Catálogo con código, proveedores y precio de compra, ficha técnica y alérgenos. Se exporta e importa en Excel.</p></div>
+        <div class="caja"><h4>Facturas recibidas</h4><p>Vincula los albaranes del mes y comprueba que el total cuadra. Admite varios tipos de IVA e IRPF.</p></div>
+      </div>
+    </section>
+
+    <!-- 4 -->
+    <section id="recetas">
+      <h2><span class="num">4</span> Recetas, escandallos y oferta</h2>
+      <p class="intro">Cada receta usa los artículos y precios de tus compras: el coste se actualiza con lo que pagas de verdad.</p>
+      <div class="video" id="video-recetas">
+        <video controls preload="none" poster="ayuda/video/3-recetas.jpg" src="ayuda/video/3-recetas.mp4" playsinline></video>
+        <p>Vídeo 3 · Receta con escandallo, merma, margen y precio de venta</p>
+      </div>
+      <ol class="pasos">
+        <li>Añade los ingredientes con su cantidad bruta y la merma.</li>
+        <li>Indica el rendimiento (unidades que salen) y el margen que quieres ganar.</li>
+        <li>La app calcula el coste por unidad y el precio de venta sugerido.</li>
+        <li>Marca la receta para la <strong>Oferta</strong> y crea cartas visuales por familias para el mostrador o los encargos.</li>
+      </ol>
+    </section>
+
+    <!-- 5 -->
+    <section id="ventas">
+      <h2><span class="num">5</span> Ventas, ingresos y personal</h2>
+      <div class="video" id="video-facturar">
+        <video controls preload="none" poster="ayuda/video/4-facturar.jpg" src="ayuda/video/4-facturar.mp4" playsinline></video>
+        <p>Vídeo 4 · Facturas a clientes, cierres de caja e informes</p>
+      </div>
+      <div class="rejilla">
+        <div class="caja"><h4>Facturas emitidas</h4><p>Factura a cafeterías, hoteles o colegios con series de numeración, vencimiento y estado de cobro. Vista para imprimir o guardar en PDF.</p></div>
+        <div class="caja"><h4>Ingresos</h4><p>Apunta la caja diaria por vías (efectivo, datáfono, Bizum…) y los tickets sueltos.</p></div>
+        <div class="caja"><h4>Personal</h4><p>Empleados, contratos y nóminas mes a mes con el coste para la empresa.</p></div>
+        <div class="caja"><h4>Informes</h4><p>Gastos por departamento, ingresos y beneficio del periodo que elijas.</p></div>
+      </div>
+    </section>
+
+    <!-- 6 -->
+    <section id="ia">
+      <h2><span class="num">6</span> Leer documentos con IA <span class="completa">Versión completa</span></h2>
+      <p class="intro">Haz una foto o sube el PDF de un albarán, una factura, una nómina, una ficha técnica o una receta, y la app rellena los datos por ti. Tú solo revisas y guardas.</p>
+      <div class="video" id="video-ia">
+        <video controls preload="none" poster="ayuda/video/5-ia.jpg" src="ayuda/video/5-ia.mp4" playsinline></video>
+        <p>Vídeo 5 · Importar con IA y leer albaranes, facturas y nóminas</p>
+      </div>
+      <div class="aviso">En la demo estas funciones se ven, pero no leen documentos: avisan de que son de la versión completa y enlazan a este vídeo.</div>
+      <ul>
+        <li>Usa tu propia clave de IA, que se configura en Configuración de empresa.</li>
+        <li>Las nóminas también se pueden leer sin IA, en tu propio equipo: el documento no sale del ordenador.</li>
+      </ul>
+    </section>
+
+    <!-- 7 -->
+    <section id="copias">
+      <h2><span class="num">7</span> Tus datos y las copias de seguridad</h2>
+      <ul>
+        <li>Los datos se guardan en el navegador de tu PC, no en un servidor.</li>
+        <li>Haz copias de seguridad desde <strong>Configuración de empresa</strong>: la app te avisa si hace días que no haces ninguna.</li>
+        <li>Con la copia pasas los datos a otro ordenador o los recuperas si algo falla.</li>
+      </ul>
+      <div class="aviso">Borrar los «datos de sitios» o «cookies» del navegador borra también los datos de la app. Haz una copia antes.</div>
+    </section>
+
+    <!-- 8 -->
+    <section id="preguntas">
+      <h2><span class="num">8</span> Preguntas frecuentes</h2>
+      <details><summary>¿Lo que hago en la demo pasa a la versión completa?</summary><p>No. La demo es solo para probar y usa datos ficticios. La versión completa empieza vacía, con tus datos.</p></details>
+      <details><summary>¿Necesito internet?</summary><p>Solo para instalarla, actualizarla y usar la IA. Lo demás funciona sin conexión.</p></details>
+      <details><summary>¿Qué pasa cuando terminan los 30 días de prueba?</summary><p>Si no activas una licencia, tus datos siguen ahí: puedes consultarlos, exportarlos y hacer copias, pero no crear ni modificar.</p></details>
+      <details><summary>Vengo de otra app o de hojas de Excel</summary><p>Artículos, albaranes y personal se pueden importar desde Excel. Si quieres que te ayudemos con el paso, <a href="/?demo=Obrador#contacto">escríbenos</a>.</p></details>
+    </section>
+
+    <footer>
+      Mundyapps-obrador · <a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a> · MundyApps
+    </footer>
+  </main>
+</div>
+<script>
+  // Vídeos aún no subidos: en lugar de un reproductor vacío, un aviso.
+  document.querySelectorAll('.video video').forEach(function (v) {
+    fetch(v.getAttribute('src'), { method: 'HEAD' }).then(function (r) {
+      if (r.ok && (r.headers.get('content-type') || '').indexOf('video') === 0) return;
+      var aviso = document.createElement('div');
+      aviso.className = 'pendiente';
+      aviso.textContent = 'Vídeo en preparación';
+      v.replaceWith(aviso);
+    }).catch(function () {});
+  });
+</script>
+<script src="/volver-web.js" defer></script>
+</body>
+</html>
