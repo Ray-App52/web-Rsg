@@ -262,15 +262,15 @@
   </main>
 </div>
 <script>
-  // Vídeos aún no subidos: en lugar de un reproductor vacío, un aviso.
+  // Si un vídeo no se puede cargar al reproducirlo, en lugar de un reproductor vacío, un aviso.
+  // (Antes se comprobaba con una petición previa, que falla en las vistas previas protegidas de Vercel.)
   document.querySelectorAll('.video video').forEach(function (v) {
-    fetch(v.getAttribute('src'), { method: 'HEAD' }).then(function (r) {
-      if (r.ok && (r.headers.get('content-type') || '').indexOf('video') === 0) return;
+    v.addEventListener('error', function () {
       var aviso = document.createElement('div');
       aviso.className = 'pendiente';
       aviso.textContent = 'Vídeo en preparación';
       v.replaceWith(aviso);
-    }).catch(function () {});
+    });
   });
 </script>
 <script src="/volver-web.js" defer></script>
